@@ -1,0 +1,22 @@
+## What this changes
+
+<!-- One or two sentences. Link the issue if there is one. -->
+
+## Why
+
+<!-- What was wrong, or what this makes possible. -->
+
+## How it was verified
+
+<!-- A clean check is not proof: SQL identifier mistakes and bad joins only
+     surface at runtime. Say which server functions or screens you actually
+     exercised, and against what data. -->
+
+- [ ] `npm run check` and `npm run build` pass
+- [ ] Exercised against a real workspace, not just a type-check
+- [ ] If the Help Center is touched: checked signed out and signed in as a customer
+- [ ] Checked the screens this touches at phone width, in light and dark
+
+## Anything reviewers should look at closely
+
+<!-- Trade-offs you made, things you were not sure about, follow-ups you left. -->

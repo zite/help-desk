@@ -1,0 +1,1187 @@
+{
+  "tables": [
+    {
+      "id": "tbNGbqmu2sU",
+      "sdkName": "organizations",
+      "name": "Organizations",
+      "primaryFieldId": "fwuy5sq4FzS",
+      "fields": [
+        {
+          "id": "fwuy5sq4FzS",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f36U6oUuvnX",
+          "sdkName": "domain",
+          "definition": {
+            "name": "Domain",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f3L6wnbrtxP",
+          "sdkName": "tier",
+          "definition": {
+            "name": "Tier",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "iqjZ",
+                  "label": "Standard",
+                  "color": "purple"
+                },
+                {
+                  "value": "4xWs",
+                  "label": "Business",
+                  "color": "orange"
+                },
+                {
+                  "value": "bMdZ",
+                  "label": "Enterprise",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f77JBgPJXPa",
+          "sdkName": "notes",
+          "definition": {
+            "name": "Notes",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "t3L1wB6Fsyz",
+      "sdkName": "customers",
+      "name": "Customers",
+      "primaryFieldId": "f2ZNXFdwnDH",
+      "fields": [
+        {
+          "id": "f2ZNXFdwnDH",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "foZgRBbejCC",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        },
+        {
+          "id": "f77XiGvmaPc",
+          "sdkName": "organizationId",
+          "definition": {
+            "name": "Organization ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f9q6ouUFtFs",
+          "sdkName": "phone",
+          "definition": {
+            "name": "Phone",
+            "type": "phone_number",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8nPzwPXYWU",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fhvgEGC8bRu",
+          "sdkName": "location",
+          "definition": {
+            "name": "Location",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f9N4ZaTUgmU",
+          "sdkName": "notes",
+          "definition": {
+            "name": "Notes",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "t68C6yf4xmm",
+      "sdkName": "agents",
+      "name": "Agents",
+      "primaryFieldId": "f6WzoBVkgRV",
+      "fields": [
+        {
+          "id": "f6WzoBVkgRV",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "faRRRLjWGL4",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        },
+        {
+          "id": "fddzSdAh551",
+          "sdkName": "role",
+          "definition": {
+            "name": "Role",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "pSfi",
+                  "label": "Admin",
+                  "color": "purple"
+                },
+                {
+                  "value": "k5M6",
+                  "label": "Agent",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fshTAtnYBnM",
+          "sdkName": "teamId",
+          "definition": {
+            "name": "Team ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwSzjQHHWj6",
+          "sdkName": "active",
+          "definition": {
+            "name": "Active",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwGmxbdDY1G",
+          "sdkName": "signature",
+          "definition": {
+            "name": "Signature",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbwK6miAUQQ",
+      "sdkName": "teams",
+      "name": "Teams",
+      "primaryFieldId": "fwa5ca2Z24N",
+      "fields": [
+        {
+          "id": "fwa5ca2Z24N",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fb31hSLrbUm",
+          "sdkName": "description",
+          "definition": {
+            "name": "Description",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tvBUDrddAvy",
+      "sdkName": "tickets",
+      "name": "Tickets",
+      "primaryFieldId": "femSpLC4tjZ",
+      "fields": [
+        {
+          "id": "femSpLC4tjZ",
+          "sdkName": "subject",
+          "definition": {
+            "name": "Subject",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fsoMpDXKgLV",
+          "sdkName": "number",
+          "definition": {
+            "name": "Number",
+            "type": "autonumber",
+            "template": {}
+          }
+        },
+        {
+          "id": "fp7aLeHiQiC",
+          "sdkName": "status",
+          "definition": {
+            "name": "Status",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "7vGf",
+                  "label": "New",
+                  "color": "purple"
+                },
+                {
+                  "value": "j62a",
+                  "label": "Open",
+                  "color": "orange"
+                },
+                {
+                  "value": "cXTU",
+                  "label": "Pending",
+                  "color": "blue"
+                },
+                {
+                  "value": "vD4X",
+                  "label": "On hold",
+                  "color": "gray"
+                },
+                {
+                  "value": "iykh",
+                  "label": "Solved",
+                  "color": "red"
+                },
+                {
+                  "value": "gyT4",
+                  "label": "Closed",
+                  "color": "yellow"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fg2Ut77QogY",
+          "sdkName": "priority",
+          "definition": {
+            "name": "Priority",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "8Jkm",
+                  "label": "Low",
+                  "color": "purple"
+                },
+                {
+                  "value": "bKN8",
+                  "label": "Normal",
+                  "color": "orange"
+                },
+                {
+                  "value": "6CQU",
+                  "label": "High",
+                  "color": "blue"
+                },
+                {
+                  "value": "b3j4",
+                  "label": "Urgent",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f2aW2UDQS2A",
+          "sdkName": "channel",
+          "definition": {
+            "name": "Channel",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "uuvC",
+                  "label": "Email",
+                  "color": "purple"
+                },
+                {
+                  "value": "3PBv",
+                  "label": "Help center",
+                  "color": "orange"
+                },
+                {
+                  "value": "ec95",
+                  "label": "Chat",
+                  "color": "blue"
+                },
+                {
+                  "value": "rRCD",
+                  "label": "Phone",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fi1kuhj63ip",
+          "sdkName": "customerId",
+          "definition": {
+            "name": "Customer ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5CwPVguSx3",
+          "sdkName": "assigneeId",
+          "definition": {
+            "name": "Assignee ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "ftzDA1XLBvZ",
+          "sdkName": "teamId",
+          "definition": {
+            "name": "Team ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fw9gkvmEor3",
+          "sdkName": "tags",
+          "definition": {
+            "name": "Tags",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fhYgRKxFWGT",
+          "sdkName": "preview",
+          "definition": {
+            "name": "Preview",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f4NNqmmYeFd",
+          "sdkName": "lastMessageAt",
+          "definition": {
+            "name": "Last Message At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f3fjmqwm5Ge",
+          "sdkName": "lastCustomerMessageAt",
+          "definition": {
+            "name": "Last Customer Message At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f2V7ZYWunEe",
+          "sdkName": "firstResponseAt",
+          "definition": {
+            "name": "First Response At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fd4EWTSSDaW",
+          "sdkName": "firstResponseDueAt",
+          "definition": {
+            "name": "First Response Due At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f5a5SSSQ41r",
+          "sdkName": "resolutionDueAt",
+          "definition": {
+            "name": "Resolution Due At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fgHi3xeLXHR",
+          "sdkName": "solvedAt",
+          "definition": {
+            "name": "Solved At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fj2r8hNCaRc",
+          "sdkName": "snoozedUntil",
+          "definition": {
+            "name": "Snoozed Until",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fbLt96JwxhQ",
+          "sdkName": "awaitingAgent",
+          "definition": {
+            "name": "Awaiting Agent",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fbKF5qAJQPj",
+          "sdkName": "csatRating",
+          "definition": {
+            "name": "CSAT Rating",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "oG8M",
+                  "label": "Good",
+                  "color": "purple"
+                },
+                {
+                  "value": "mn4d",
+                  "label": "Bad",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fvTgXZgkptM",
+          "sdkName": "csatComment",
+          "definition": {
+            "name": "CSAT Comment",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f4kCYBV4F47",
+          "sdkName": "csatAt",
+          "definition": {
+            "name": "CSAT At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fpti69oKGPK",
+          "sdkName": "openedAt",
+          "definition": {
+            "name": "Opened At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "t4GHZ4iV5yx",
+      "sdkName": "messages",
+      "name": "Messages",
+      "primaryFieldId": "fnFkd5EMB1f",
+      "fields": [
+        {
+          "id": "fnFkd5EMB1f",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f9AX4ru2E9e",
+          "sdkName": "ticketId",
+          "definition": {
+            "name": "Ticket ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqBfbSEvAjG",
+          "sdkName": "kind",
+          "definition": {
+            "name": "Kind",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "dxdT",
+                  "label": "Reply",
+                  "color": "purple"
+                },
+                {
+                  "value": "8FEm",
+                  "label": "Note",
+                  "color": "orange"
+                },
+                {
+                  "value": "eD66",
+                  "label": "Event",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fhy2Bo6CuXW",
+          "sdkName": "authorType",
+          "definition": {
+            "name": "Author Type",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "of4R",
+                  "label": "Customer",
+                  "color": "purple"
+                },
+                {
+                  "value": "tsav",
+                  "label": "Agent",
+                  "color": "orange"
+                },
+                {
+                  "value": "psTL",
+                  "label": "System",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "ffpC9epQNMW",
+          "sdkName": "authorId",
+          "definition": {
+            "name": "Author ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fjLZgafdcob",
+          "sdkName": "authorName",
+          "definition": {
+            "name": "Author Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5FTf4Br5RS",
+          "sdkName": "sentAt",
+          "definition": {
+            "name": "Sent At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "t8A5W38FQZV",
+      "sdkName": "tags",
+      "name": "Tags",
+      "primaryFieldId": "fnrHaV6zpH1",
+      "fields": [
+        {
+          "id": "fnrHaV6zpH1",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqSz8C7xNnF",
+          "sdkName": "color",
+          "definition": {
+            "name": "Color",
+            "type": "single_line_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tiGEy7Trma6",
+      "sdkName": "macros",
+      "name": "Macros",
+      "primaryFieldId": "faZf1FBDwvT",
+      "fields": [
+        {
+          "id": "faZf1FBDwvT",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fw36F2Bdrqn",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkcYjpyoR6K",
+          "sdkName": "setStatus",
+          "definition": {
+            "name": "Set Status",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fhq4g4iZhfc",
+          "sdkName": "setPriority",
+          "definition": {
+            "name": "Set Priority",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "foidppHbhuT",
+          "sdkName": "addTags",
+          "definition": {
+            "name": "Add Tags",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcQQMuCwG3H",
+          "sdkName": "uses",
+          "definition": {
+            "name": "Uses",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "toLcmooJdmz",
+      "sdkName": "slaPolicies",
+      "name": "SLA Policies",
+      "primaryFieldId": "f4yiz8aaBUa",
+      "fields": [
+        {
+          "id": "f4yiz8aaBUa",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fvU1T7aDR6s",
+          "sdkName": "priority",
+          "definition": {
+            "name": "Priority",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "c6on",
+                  "label": "Low",
+                  "color": "purple"
+                },
+                {
+                  "value": "kRXn",
+                  "label": "Normal",
+                  "color": "orange"
+                },
+                {
+                  "value": "eCxU",
+                  "label": "High",
+                  "color": "blue"
+                },
+                {
+                  "value": "eS73",
+                  "label": "Urgent",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fnvMcAJZq6F",
+          "sdkName": "firstResponseMinutes",
+          "definition": {
+            "name": "First Response Minutes",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fey3SmydSUR",
+          "sdkName": "resolutionMinutes",
+          "definition": {
+            "name": "Resolution Minutes",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fe8M1gLxg96",
+          "sdkName": "active",
+          "definition": {
+            "name": "Active",
+            "type": "checkbox",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tfHDk86g3zF",
+      "sdkName": "categories",
+      "name": "Categories",
+      "primaryFieldId": "fdkYPYYHz7Q",
+      "fields": [
+        {
+          "id": "fdkYPYYHz7Q",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fn68ytn3D3o",
+          "sdkName": "slug",
+          "definition": {
+            "name": "Slug",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fm6fkWRB1BH",
+          "sdkName": "description",
+          "definition": {
+            "name": "Description",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fr7pk1mvDRL",
+          "sdkName": "icon",
+          "definition": {
+            "name": "Icon",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fseqwYwhHaJ",
+          "sdkName": "position",
+          "definition": {
+            "name": "Position",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tc6b33ahEzm",
+      "sdkName": "articles",
+      "name": "Articles",
+      "primaryFieldId": "fcMp4DhEg1B",
+      "fields": [
+        {
+          "id": "fcMp4DhEg1B",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fgWvLSHKM12",
+          "sdkName": "slug",
+          "definition": {
+            "name": "Slug",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "ffYXSvW9Aku",
+          "sdkName": "categoryId",
+          "definition": {
+            "name": "Category ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fdYB3XJP2sR",
+          "sdkName": "excerpt",
+          "definition": {
+            "name": "Excerpt",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fw81kLfJPmn",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fbFhPuxHB5f",
+          "sdkName": "status",
+          "definition": {
+            "name": "Status",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "pxEY",
+                  "label": "Draft",
+                  "color": "purple"
+                },
+                {
+                  "value": "3uDM",
+                  "label": "Published",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "ffcvss8EXpc",
+          "sdkName": "authorId",
+          "definition": {
+            "name": "Author ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fpxRnaZiCq1",
+          "sdkName": "views",
+          "definition": {
+            "name": "Views",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fgiebXMwZ7p",
+          "sdkName": "helpfulYes",
+          "definition": {
+            "name": "Helpful Yes",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fwgBoCP4N9j",
+          "sdkName": "helpfulNo",
+          "definition": {
+            "name": "Helpful No",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fsD6BSgz9av",
+          "sdkName": "publishedAt",
+          "definition": {
+            "name": "Published At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tidnv1Lk9kL",
+      "sdkName": "views",
+      "name": "Views",
+      "primaryFieldId": "f5NqLTkdSMV",
+      "fields": [
+        {
+          "id": "f5NqLTkdSMV",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f4QdVJs9FQ4",
+          "sdkName": "filters",
+          "definition": {
+            "name": "Filters",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fdA5ydXoApn",
+          "sdkName": "ownerId",
+          "definition": {
+            "name": "Owner ID",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqJWtRy6sFy",
+          "sdkName": "shared",
+          "definition": {
+            "name": "Shared",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fexY4isES29",
+          "sdkName": "position",
+          "definition": {
+            "name": "Position",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbJ5Sa7ur4x",
+      "sdkName": "settings",
+      "name": "Settings",
+      "primaryFieldId": "fdfwABJxKm6",
+      "fields": [
+        {
+          "id": "fdfwABJxKm6",
+          "sdkName": "companyName",
+          "definition": {
+            "name": "Company Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fv9pAL6DvZ6",
+          "sdkName": "helpCenterTitle",
+          "definition": {
+            "name": "Help Center Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "ftp5Bt42yHs",
+          "sdkName": "tagline",
+          "definition": {
+            "name": "Tagline",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f2inzbbZWxA",
+          "sdkName": "supportEmail",
+          "definition": {
+            "name": "Support Email",
+            "type": "email",
+            "template": {}
+          }
+        },
+        {
+          "id": "fvDxVex7Fav",
+          "sdkName": "csatEnabled",
+          "definition": {
+            "name": "CSAT Enabled",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5Hv2fUxruc",
+          "sdkName": "autoCloseDays",
+          "definition": {
+            "name": "Auto Close Days",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

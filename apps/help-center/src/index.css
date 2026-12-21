@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Help Center: porcelain, ink and one lagoon accent.
+ *
+ * Neutrals lean very slightly warm so the ground reads as paper, not grey-blue.
+ * The accent is spent on the primary action, links, focus and "you are here".
+ * Red and amber only ever mean an SLA or an internal note. Colours are raw RGB
+ * channels so opacity modifiers composite; each theme is stepped against its own
+ * surfaces (ink-3 clears 4.5:1 on card and on sunken in both).
+ */
+@layer base {
+  :root {
+    --paper: 248 247 244;
+    --card: 255 255 255;
+    --sunken: 243 242 238;
+    --hover: 240 239 235;
+    --pressed: 232 230 225;
+    --selected: 231 242 241;
+    --line: 233 231 226;
+    --line-strong: 214 211 204;
+    /* A control's border is often the only thing marking it: 3:1 on card. */
+    --control: 146 142 134;
+
+    --ink: 25 25 23;
+    --ink-2: 78 76 71;
+    --ink-3: 106 103 97;
+
+    --accent: 12 108 104;
+    --on-accent: 255 255 255;
+
+    --success: 24 122 72;
+    --warning: 156 88 0;
+    --danger: 192 45 32;
+    --info: 33 98 184;
+
+    --note: 255 248 230;
+    --note-line: 238 214 160;
+    --note-ink: 112 72 0;
+
+    --shadow: 36 30 20;
+    color-scheme: light;
+  }
+
+  .dark {
+    --paper: 18 18 17;
+    --card: 26 26 24;
+    --sunken: 22 22 21;
+    --hover: 36 36 34;
+    --pressed: 46 46 43;
+    --selected: 22 48 47;
+    --line: 42 42 39;
+    --line-strong: 60 60 56;
+    --control: 112 110 104;
+
+    --ink: 237 236 232;
+    --ink-2: 184 182 176;
+    --ink-3: 150 147 141;
+
+    --accent: 64 186 176;
+    --on-accent: 8 22 21;
+
+    --success: 98 200 140;
+    --warning: 236 176 80;
+    --danger: 244 128 112;
+    --info: 124 172 240;
+
+    --note: 44 37 20;
+    --note-line: 92 74 32;
+    --note-ink: 240 204 136;
+
+    --shadow: 0 0 0;
+    color-scheme: dark;
+  }
+
+  * {
+    border-color: rgb(var(--line));
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ui text-ink antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: rgb(var(--ink-3));
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--line-strong)) transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgb(var(--line-strong));
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  .skeleton {
+    background: linear-gradient(90deg, rgb(var(--sunken)) 0%, rgb(var(--hover)) 50%, rgb(var(--sunken)) 100%);
+    background-size: 200% 100%;
+    @apply animate-shimmer rounded-sm;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Written content: messages, notes, articles. */
+  .prose-desk {
+    @apply text-body text-ink;
+    overflow-wrap: anywhere;
+  }
+  .prose-desk > * + * {
+    margin-top: 0.65em;
+  }
+  .prose-desk h1 {
+    @apply font-display text-[28px] leading-9;
+    margin-top: 1.1em;
+  }
+  .prose-desk h2 {
+    @apply font-display text-[23px] leading-8;
+    margin-top: 1.1em;
+  }
+  .prose-desk h3 {
+    @apply text-title font-semibold;
+    margin-top: 1em;
+  }
+  .prose-desk > :first-child {
+    margin-top: 0;
+  }
+  .prose-desk p {
+    line-height: 1.6;
+  }
+  .prose-desk strong {
+    font-weight: 600;
+  }
+  .prose-desk a {
+    @apply text-accent underline decoration-accent/40 decoration-1 underline-offset-[3px] hover:decoration-accent;
+  }
+  .prose-desk ul,
+  .prose-desk ol {
+    padding-left: 1.35em;
+  }
+  .prose-desk ul {
+    list-style: disc;
+  }
+  .prose-desk ol {
+    list-style: decimal;
+  }
+  .prose-desk li + li {
+    margin-top: 0.25em;
+  }
+  .prose-desk li::marker {
+    color: rgb(var(--ink-3));
+  }
+  .prose-desk blockquote {
+    @apply border-l-2 border-line-strong pl-3 text-ink-2;
+  }
+  .prose-desk code {
+    @apply rounded-xs bg-sunken px-1 py-px font-mono text-[13px];
+  }
+  .prose-desk pre {
+    @apply overflow-x-auto rounded-md bg-sunken p-3 font-mono text-[13px] leading-5;
+  }
+  .prose-desk pre code {
+    @apply bg-transparent p-0;
+  }
+  .prose-desk hr {
+    @apply my-4 border-line;
+  }
+  .prose-desk table {
+    @apply w-full border-collapse overflow-hidden rounded-md text-ui;
+  }
+  .prose-desk th {
+    @apply border-b border-line bg-sunken px-3 py-2 text-left text-micro font-semibold uppercase text-ink-3;
+  }
+  .prose-desk td {
+    @apply border-b border-line px-3 py-2 align-top;
+  }
+  .prose-desk img {
+    @apply rounded-md;
+  }
+
+  /* Toasts are ink receipts in light mode and bone in dark. */
+  [data-sonner-toaster] [data-sonner-toast] {
+    --normal-bg: rgb(var(--ink));
+    --normal-text: rgb(var(--card));
+    --normal-border: transparent;
+    font-family: Geist, ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    border-radius: 12px !important;
+    box-shadow: 0 16px 40px -14px rgb(var(--shadow) / 0.45) !important;
+  }
+  [data-sonner-toaster] [data-sonner-toast] [data-description] {
+    color: rgb(var(--card) / 0.75) !important;
+  }
+  [data-sonner-toaster] [data-sonner-toast] [data-button] {
+    background: rgb(var(--card)) !important;
+    color: rgb(var(--ink)) !important;
+    font-weight: 600;
+    border-radius: 6px !important;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}

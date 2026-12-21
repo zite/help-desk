@@ -1,0 +1,47 @@
+Help Desk
+Copyright (c) 2026 Restly, Inc. DBA Zite
+
+This product includes third-party software, listed below with its licensing.
+Everything else in this repository is MIT licensed. See LICENSE.
+
+--------------------------------------------------------------------------------
+shadcn/ui, MIT License
+https://ui.shadcn.com
+
+The files in packages/components/ui/ were generated with the shadcn CLI and have
+been MODIFIED. shadcn/ui is distributed as source you copy into your own tree
+rather than as a dependency, so these files are maintained here rather than
+upstream. Neither app imports them; each app has its own kit in src/ui/.
+
+Copyright (c) 2023 shadcn
+--------------------------------------------------------------------------------
+Radix UI, MIT License
+https://www.radix-ui.com
+
+Used as a dependency (@radix-ui/react-*) by both apps' UI kits and by the
+shadcn/ui components above.
+
+Copyright (c) 2022 WorkOS
+--------------------------------------------------------------------------------
+Phosphor Icons, MIT License
+https://phosphoricons.com
+
+Used as a dependency (@phosphor-icons/react) for every icon in both apps.
+
+Copyright (c) 2020 Phosphor Icons
+--------------------------------------------------------------------------------
+Lucide, ISC License
+https://lucide.dev
+
+Used as a dependency (lucide-react) by the shadcn/ui components in
+packages/components only. Lucide is a fork of Feather Icons.
+
+Copyright (c) 2022 Lucide Contributors
+Copyright (c) 2013-2022 Cole Bemis (Feather Icons, MIT)
+--------------------------------------------------------------------------------
+Geist, Geist Mono and Newsreader, SIL Open Font License 1.1
+https://fonts.google.com
+
+Both apps load these typefaces from Google Fonts by URL. They are not
+redistributed here.
+--------------------------------------------------------------------------------
