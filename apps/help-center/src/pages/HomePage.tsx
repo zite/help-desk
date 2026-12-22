@@ -74,8 +74,9 @@ export function HomePage() {
             <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-selected text-accent">
               <BookOpenText size={22} weight="duotone" />
             </div>
-            <h2 className="font-display text-display-sm text-ink">Our help articles are on their way</h2>
-            <p className="mt-1.5 max-w-md text-body text-ink-2">We’re still writing them up. In the meantime, ask us directly and we’ll answer you personally.</p>
+            <h2 className="font-display text-display-sm text-ink">No articles published yet</h2>
+            <p className="mt-1.5 max-w-md text-body text-ink-2">Ask us directly below and we’ll answer you personally.</p>
+            <p className="mt-4 text-meta text-ink-3">Articles published from the Help Desk knowledge base show up here.</p>
           </div>
         ) : (
           <>
