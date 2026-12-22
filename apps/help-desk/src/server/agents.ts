@@ -1,6 +1,7 @@
 import { ZiteError } from 'zitejs/start';
 import { zite } from 'zitejs/db';
 import type { Agent } from './schemas';
+import { isDemo } from './demoPreview';
 import { nullable, text } from './util';
 
 type SessionContext = { user?: { email?: string | null; name?: string | null; firstName?: string | null; lastName?: string | null } | null };
@@ -28,6 +29,14 @@ export async function getMe(context: SessionContext): Promise<Agent> {
 
   const { records } = await zite.agents.findAll({ filters: { email }, limit: 1 });
   if (records[0]) return toAgent(records[0]);
+
+  // The demo's database is read-only and refuses the whole request on any write,
+  // so the visitor acts as the first admin instead of joining.
+  if (isDemo(context)) {
+    const { records: admins } = await zite.agents.findAll({ filters: { role: 'Admin' }, limit: 1 });
+    if (admins[0]) return toAgent(admins[0]);
+    return { id: 'demo', name: 'Demo visitor', email, role: 'Admin', teamId: null, active: true, signature: '' };
+  }
 
   const { rows } = await zite.sql({
     query: `SELECT COUNT(*) FILTER (WHERE "role" = 'Admin' AND "email" NOT LIKE '%@example.com') AS "admins" FROM "Agents"`,
